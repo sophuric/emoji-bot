@@ -30,7 +30,7 @@ See [`sophur/emoji-bot` on Docker Hub](https://hub.docker.com/r/sophur/emoji-bot
       emoji-bot:
         image: sophur/emoji-bot:latest
         volumes:
-          - ./database:/bot/db
+          - database:/bot/db
         environment:
           - TOKEN=${TOKEN}
           - CLIENT_ID=${CLIENT_ID}
